@@ -39,8 +39,62 @@ router.get("/", async (req, res) => {
                         "rate": 4.1,
                         "count": 259
                     }
-                }
-            ]
+                },
+                    {
+                      "id": 3,
+                      "title": "Smartphone",
+                      "price": 15000,
+                      "description": "A sleek smartphone with powerful performance, long battery life, and vibrant display.",
+                      "category": "Electronics",
+                      "image": "https://th.bing.com/th/id/OIP.0C-VuO-_LddSx1yyVg1_fAHaHa?w=189&h=189&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+                      "rating": { "rate": 4.2, "count": 210 }
+                    },
+                    {
+                      "id": 4,
+                      "title": "Laptop",
+                      "price": 55000,
+                      "description": "A high-performance laptop designed for productivity, gaming, and creative work.",
+                      "category": "Electronics",
+                      "image": "https://th.bing.com/th/id/OIP.oPlkXLplxzCk0xBi2G31VwHaEK?w=297&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+                      "rating": { "rate": 4.5, "count": 150 }
+                    },
+                    {
+                      "id": 5,
+                      "title": "Casual T-Shirt",
+                      "price": 499,
+                      "description": "A comfortable cotton T-shirt perfect for everyday wear with a stylish fit.",
+                      "category": "Fashion",
+                      "image": "https://th.bing.com/th/id/OIP.QR8f_jvFFezdEdDZ_Nf8RAHaHa?w=208&h=208&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+                      "rating": { "rate": 4.0, "count": 320 }
+                    },
+                    {
+                      "id": 6,
+                      "title": "Jeans",
+                      "price": 1299,
+                      "description": "Durable denim jeans with a modern cut, perfect for casual and semi-formal occasions.",
+                      "category": "Fashion",
+                      "image": "https://th.bing.com/th/id/OIP.bpG5_Wz2GML5O9ebcDW44wHaJ4?w=208&h=277&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+                      "rating": { "rate": 4.3, "count": 180 }
+                    },
+                    {
+                      "id": 7,
+                      "title": "Coffee Maker",
+                      "price": 2999,
+                      "description": "Brew rich and aromatic coffee at home with this easy-to-use coffee maker.",
+                      "category": "Home",
+                      "image": "https://th.bing.com/th/id/OIP.6yFglW2p0YfJPH3ZiZjzYQHaHa?w=207&h=207&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+                      "rating": { "rate": 4.1, "count": 95 }
+                    },
+                    {
+                      "id": 8,
+                      "title": "Chair",
+                      "price": 1999,
+                      "description": "A sturdy and comfortable chair designed to complement your home or office setup.",
+                      "category": "Home",
+                      "image": "https://th.bing.com/th/id/OIP.RJbxOn9QKIXS-dgZO1-gfQHaHa?w=192&h=192&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+                      "rating": { "rate": 4.0, "count": 140 }
+                    }
+                  ]
         )
     } catch (err) {
         res.status(500).json({

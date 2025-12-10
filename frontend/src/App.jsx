@@ -7,15 +7,14 @@ import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Products from "./pages/Products";
 import Todos from "./pages/Todos";
-import Cart from "./pages/cart";     
+import Cart from "./pages/cart";   
+import ProductDetail from "./pages/ProductDetail";
 
-// ✅ Home page with search + filter + categories
 function Home({ addToCart }) {
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState("all");
   const navigate = useNavigate();
 
-  // Sample product categories
   const categories = {
     Electronics: [
       { id: 1, title: "Smartphone", price: 15000, image: "https://th.bing.com/th/id/OIP.0C-VuO-_LddSx1yyVg1_fAHaHa?w=189&h=189&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1" },
@@ -30,7 +29,7 @@ function Home({ addToCart }) {
       { id: 6, title: "Chair", price: 1999, image: "https://th.bing.com/th/id/OIP.RJbxOn9QKIXS-dgZO1-gfQHaHa?w=192&h=192&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1" },
     ],
   };
-  // Filtering logic
+
   const filteredCategories = Object.keys(categories).reduce((acc, cat) => {
     if (filter !== "all" && filter !== cat) return acc;
     acc[cat] = categories[cat].filter((p) =>
@@ -154,7 +153,6 @@ export default function App() {
   const [cart, setCart] = useState([]);
 
   const addToCart = (product) => {
-    // ✅ Check if product already exists, increase quantity
     const existing = cart.find((item) => item.id === product.id);
     if (existing) {
       setCart(
@@ -185,7 +183,9 @@ export default function App() {
           <Route path="/register" element={<Register />} />
           <Route path="/todos" element={<Todos />} />
           <Route path="/cart" element={<Cart cart={cart} removeFromCart={removeFromCart} />} />
-        </Routes>
+  <Route path="/products" element={<Products />} />
+  <Route path="/products/:id" element={<ProductDetail />} />   {/* ✅ detail route */}
+</Routes>
       </BrowserRouter>
     </AuthProvider>
   );

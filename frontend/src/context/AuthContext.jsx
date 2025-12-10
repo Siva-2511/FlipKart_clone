@@ -1,17 +1,15 @@
 import { createContext, useContext, useState } from "react";
 
-const AuthContext = createContext(); // DO NOT EXPORT THIS DIRECTLY
+const AuthContext = createContext(); 
 
 export const AuthProvider = ({ children }) => {
   const [token, setToken] = useState(localStorage.getItem("token") || "");
 
-  // Save JWT token
   const saveToken = (tk) => {
     localStorage.setItem("token", tk);
     setToken(tk);
   };
 
-  // Remove JWT token
   const logout = () => {
     localStorage.removeItem("token");
     setToken("");
@@ -75,5 +73,4 @@ export const AuthProvider = ({ children }) => {
   );
 };
 
-// HOW TO ACCESS TOKEN ANYWHERE
 export const useAuth = () => useContext(AuthContext);

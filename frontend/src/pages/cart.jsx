@@ -1,5 +1,4 @@
 export default function Cart({ cart, removeFromCart }) {
-    // ✅ Calculate total price
     const totalPrice = cart.reduce((sum, item) => sum + item.price, 0);
   
     return (
@@ -62,7 +61,7 @@ export default function Cart({ cart, removeFromCart }) {
               </div>
             ))}
   
-            {/* ✅ Show total price */}
+            {/* Show total price */}
             <div
               style={{
                 marginTop: "20px",
@@ -78,7 +77,7 @@ export default function Cart({ cart, removeFromCart }) {
               Total: ₹ {totalPrice}
             </div>
   
-            {/* ✅ Checkout button */}
+            {/*  Checkout button */}
             <div style={{ textAlign: "right", marginTop: "15px" }}>
               <button
                 style={{

@@ -2,23 +2,22 @@ import { Link } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 
 export default function Navbar() {
-  const { token, logout } = useAuth();   // <-- works correctly
+  const { token, logout } = useAuth();  
 
   return (
     <nav
       style={{
         display: "flex",
         justifyContent: "space-between",
-        alignItems: "center",   // ✅ added for vertical alignment
+        alignItems: "center",   
         padding: "15px",
         background: "#222",
         color: "white",
       }}
     >
-      {/* ✅ Added Logo + Brand */}
       <div style={{ display: "flex", alignItems: "center" }}>
         <img
-          src="https://th.bing.com/th/id/OIP.vBmeNfhXI1Sue8fAfAmKWAHaEK?w=307&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1"   // place logo in /public folder
+          src="https://th.bing.com/th/id/OIP.vBmeNfhXI1Sue8fAfAmKWAHaEK?w=307&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1"  
           alt="ClickKart Logo"
           style={{ height: "40px", marginRight: "10px" }}
         />

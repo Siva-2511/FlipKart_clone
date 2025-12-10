@@ -1,4 +1,3 @@
-// src/pages/Todos.jsx
 import React, { useEffect, useState } from "react";
 
 const API_BASE = "http://localhost:5000";
@@ -150,7 +149,6 @@ export default function Todos() {
         </button>
       </div>
 
-      {/* Feedback */}
       {loading && <p style={{ textAlign: "center" }}>⏳ Loading todos...</p>}
       {error && <p style={{ color: "red", textAlign: "center" }}>{error}</p>}
       {message && <p style={{ color: "green", textAlign: "center" }}>{message}</p>}
